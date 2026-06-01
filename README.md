@@ -30,6 +30,6 @@
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=renkanaeru71&show_icons=true&theme=tokyonight)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=USERNAME)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=renkanaeru71&layout=compact&theme=tokyonight)
