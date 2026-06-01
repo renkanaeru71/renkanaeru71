@@ -28,14 +28,6 @@
 
 ---
 
-## 🛠️ Languages & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,php,html,css,js,linux,git,github,mysql,vscode" />
-</p>
-
----
-
 ## 📈 GitHub Streak
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=renkanaeru71&theme=tokyonight)](https://git.io/streak-stats)
