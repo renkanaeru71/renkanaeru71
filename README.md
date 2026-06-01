@@ -2,7 +2,7 @@
 
 # Hey there 👋
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG5lY2g5cWQ1YzY5cDhtN2h3M2Q0YzQ4d2g4bG81cGF0Y2Z1dGJxNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0HlBO7eyXzSZkJri/giphy.gif" width="150">
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MXcycWlxNXYyYm1vdGpiMmpmdGxweW1oNDY2cGtsM2x1cTRrZm83MyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/GRPy8MKag9U1U88hzY/giphy.gif" width="150">
 
 ### Informatics Student 💻
 ### Learning Networking & Software Development 🚀
