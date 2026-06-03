@@ -28,12 +28,6 @@
 
 ---
 
-## 📈 GitHub Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=renkanaeru71&theme=tokyonight)](https://git.io/streak-stats)
-
----
-
 ## 📊 Top Languages
 
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=renkanaeru71&layout=compact&theme=tokyonight" />
